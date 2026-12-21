@@ -112,6 +112,30 @@
       ]
     },
     {
+      "id": "basketcoin",
+      "name": "BasketCoin",
+      "description": "Mint and redeem BKT on Base, an ERC-20 tracking an equal-weight basket of 16 currencies to preserve purchasing power.",
+      "url": "https://basket-coin.com/",
+      "icon": "assets/dapps/basketcoin.png",
+      "chains": [
+        "base"
+      ],
+      "categories": [
+        "defi"
+      ],
+      "developer": {
+        "name": "BasketCoin",
+        "url": "https://basket-coin.com/"
+      },
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-21",
+      "supportedClients": [
+        "android"
+      ]
+    },
+    {
       "id": "beefy",
       "name": "Beefy",
       "description": "Explore automated yield vaults and manage supported DeFi positions.",
