@@ -114,7 +114,7 @@
     {
       "id": "basketcoin",
       "name": "BasketCoin",
-      "description": "Mint and redeem BKT on Base, an ERC-20 tracking an equal-weight basket of 16 currencies to preserve purchasing power.",
+      "description": "Mint and redeem BKT, an ERC-20 on Base that tracks an equal-weight basket of 16 currencies. Unaudited; the price can go down.",
       "url": "https://basket-coin.com/",
       "icon": "assets/dapps/basketcoin.png",
       "chains": [
