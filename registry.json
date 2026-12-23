@@ -1163,6 +1163,31 @@
       ]
     },
     {
+      "id": "wispra",
+      "name": "Wispra",
+      "description": "Swap tokens and provide liquidity on VEX EVM through the Wispra constant-product AMM.",
+      "url": "https://wispra.windcrypto.com/",
+      "icon": "assets/dapps/wispra.png",
+      "chains": [
+        "vexEvm"
+      ],
+      "categories": [
+        "defi"
+      ],
+      "developer": {
+        "name": "PT WIND KRIPTOGRAFI TEKNOLOGI",
+        "url": "https://windcrypto.com/"
+      },
+      "status": "active",
+      "featured": false,
+      "verified": true,
+      "addedAt": "2026-12-23",
+      "supportedClients": [
+        "android",
+        "telegram"
+      ]
+    },
+    {
       "id": "yearn",
       "name": "Yearn",
       "description": "Browse yield vaults and manage supported automated DeFi strategies.",
