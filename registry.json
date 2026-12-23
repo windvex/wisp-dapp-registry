@@ -165,6 +165,31 @@
       ]
     },
     {
+      "id": "celery",
+      "name": "Celery",
+      "description": "18+ pixel card game. Collect, trade or fuse NFT sets on BNB Chain. Live draws are paid, random and nonrefundable. Preview costs without a wallet.",
+      "url": "https://app.celery.trade/",
+      "icon": "assets/dapps/celery.png",
+      "chains": [
+        "bnb"
+      ],
+      "categories": [
+        "games",
+        "nft"
+      ],
+      "developer": {
+        "name": "Celery",
+        "url": "https://celery.trade/"
+      },
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-23",
+      "supportedClients": [
+        "android"
+      ]
+    },
+    {
       "id": "chiliz-bridge",
       "name": "Chiliz Bridge",
       "description": "Bridge supported assets between Chiliz Chain and other available networks.",
