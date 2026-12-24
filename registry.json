@@ -165,6 +165,40 @@
       ]
     },
     {
+      "id": "bitpont",
+      "name": "Bitpont",
+      "description": "Compare token swap quotes and review bridge routes, fees and minimum amounts before signing.",
+      "url": "https://www.bitpont.com/",
+      "icon": "assets/dapps/bitpont.png",
+      "chains": [
+        "arbitrum",
+        "base",
+        "bitcoin",
+        "bnb",
+        "ethereum",
+        "hyperliquid",
+        "optimism",
+        "polygon",
+        "solana",
+        "tron"
+      ],
+      "categories": [
+        "bridge",
+        "defi"
+      ],
+      "developer": {
+        "name": "Bitpont",
+        "url": "https://www.bitpont.com/developers/"
+      },
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-18",
+      "supportedClients": [
+        "android"
+      ]
+    },
+    {
       "id": "chiliz-bridge",
       "name": "Chiliz Bridge",
       "description": "Bridge supported assets between Chiliz Chain and other available networks.",
