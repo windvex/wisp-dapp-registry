@@ -958,6 +958,30 @@
       ]
     },
     {
+      "id": "vestrionis",
+      "name": "Vestrionis",
+      "description": "Open fixed-term BNB and USDC liquidity vaults on BNB Smart Chain with soulbound ERC-721 receipts.",
+      "url": "https://vestrionis.io/vault/",
+      "icon": "assets/dapps/vestrionis.png",
+      "chains": [
+        "bnb"
+      ],
+      "categories": [
+        "defi"
+      ],
+      "developer": {
+        "name": "Vestrionis",
+        "url": "https://vestrionis.io/"
+      },
+      "status": "active",
+      "featured": false,
+      "verified": false,
+      "addedAt": "2026-12-28",
+      "supportedClients": [
+        "android"
+      ]
+    },
+    {
       "id": "wind-assets",
       "name": "WIND Assets",
       "description": "Register and update VEX Native or VEX EVM token metadata using one Wisp Wallet signed form.",
